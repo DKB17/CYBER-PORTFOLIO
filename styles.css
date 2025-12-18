@@ -1,0 +1,126 @@
+/* Body */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: blue;
+    color: #222;
+    scroll-behavior: smooth;
+'
+}
+
+/* Navigation */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #0d47a1;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+nav .logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav .nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+    height: 80vh;
+    background: url("images/hero.jpg") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero .btn {
+    background: white;
+    color: #0d47a1;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Sections */
+.section {
+    background: white;
+    margin: 130px auto 20px;
+    padding: 25px;
+    width: 90%;
+    max-width: 950px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.section h2 {
+    color: #0d47a1;
+    margin-bottom: 15px;
+}
+
+/* Cards */
+.card {
+    background: #f8f9fb;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border-left: 4px solid #0d47a1;
+}
+
+.card-list li {
+    background: #f0f5ff;
+    margin-bottom: 10px;
+    padding: 12px;
+    border-left: 4px solid #0d47a1;
+    border-radius: 6px;
+}
+
+/* Conclusion */
+.conclusion {
+    background: #e3f2fd;
+    padding: 12px;
+    border-left: 4px solid #0d47a1;
+    margin-top: 15px;
+}
+
+/* Footer */
+footer {
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.section-video {
+    width: 100%;
+    max-width: 700px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 20px;
+}
+
